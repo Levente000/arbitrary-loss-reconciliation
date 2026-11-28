@@ -1,0 +1,13 @@
+# Versions with which the results of the paper were produced (Python 3.11.9).
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+statsforecast==2.1.1
+hierarchicalforecast==1.5.3
+datasetsforecast==1.0.1
+utilsforecast==0.2.17
+scikit-learn==1.9.1
+joblib==1.6.0
+tqdm==4.70.1
+rich==15.0.0
+matplotlib==3.11.2
